@@ -1,16 +1,58 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/bnosac/bnosac.r-universe.dev
 	branch = HEAD
 [submodule "BTM"]
 	path = BTM
 	url = https://github.com/bnosac/btm
+[submodule "BelgiumMaps.StatBel"]
+	path = BelgiumMaps.StatBel
+	url = https://github.com/bnosac/BelgiumMaps.StatBel
+[submodule "GAlogger"]
+	path = GAlogger
+	url = https://github.com/bnosac/GAlogger
+[submodule "RDRPOSTagger"]
+	path = RDRPOSTagger
+	url = https://github.com/bnosac/RDRPOSTagger
+[submodule "audio.cohere"]
+	path = audio.cohere
+	url = https://github.com/bnosac/audio.cohere
+[submodule "audio.opus"]
+	path = audio.opus
+	url = https://github.com/bnosac/audio.opus
+[submodule "audio.transcribe"]
+	path = audio.transcribe
+	url = https://github.com/bnosac/audio.transcribe
+[submodule "audio.tstt"]
+	path = audio.tstt
+	url = https://github.com/bnosac/audio.tstt
+[submodule "audio.vadsilero"]
+	path = audio.vadsilero
+	url = https://github.com/bnosac/audio.vadsilero
+[submodule "audio.vadwebrtc"]
+	path = audio.vadwebrtc
+	url = https://github.com/bnosac/audio.vadwebrtc
+[submodule "audio.whisper"]
+	path = audio.whisper
+	url = https://github.com/bnosac/audio.whisper
+[submodule "crfsuite"]
+	path = crfsuite
+	url = https://github.com/bnosac/crfsuite
 [submodule "cronR"]
 	path = cronR
 	url = https://github.com/bnosac/cronr
+[submodule "deepwalker"]
+	path = deepwalker
+	url = https://github.com/bnosac/deepwalker
+[submodule "dlib"]
+	path = dlib
+	url = https://github.com/bnosac/dlib
 [submodule "doc2vec"]
 	path = doc2vec
 	url = https://github.com/bnosac/doc2vec
+[submodule "golgotha"]
+	path = golgotha
+	url = https://github.com/bnosac/golgotha
 [submodule "image.CannyEdges"]
 	path = image.CannyEdges
 	url = https://github.com/bnosac/image
@@ -27,14 +69,30 @@
 	path = image.CornerDetectionHarris
 	url = https://github.com/bnosac/image
 	subdir = image.CornerDetectionHarris
+[submodule "image.DenoiseNLMeans"]
+	path = image.DenoiseNLMeans
+	url = https://github.com/bnosac/image
+	subdir = image.DenoiseNLMeans
 [submodule "image.LineSegmentDetector"]
 	path = image.LineSegmentDetector
 	url = https://github.com/bnosac/image
 	subdir = image.LineSegmentDetector
+[submodule "image.OpenPano"]
+	path = image.OpenPano
+	url = https://github.com/bnosac/image
+	subdir = image.OpenPano
 [submodule "image.Otsu"]
 	path = image.Otsu
 	url = https://github.com/bnosac/image
 	subdir = image.Otsu
+[submodule "image.darknet"]
+	path = image.darknet
+	url = https://github.com/bnosac/image
+	subdir = image.darknet
+[submodule "image.dlib"]
+	path = image.dlib
+	url = https://github.com/bnosac/image
+	subdir = image.dlib
 [submodule "image.libfacedetection"]
 	path = image.libfacedetection
 	url = https://github.com/bnosac/image
@@ -42,12 +100,24 @@
 [submodule "nametagger"]
 	path = nametagger
 	url = https://github.com/bnosac/nametagger
+[submodule "pattern.nlp"]
+	path = pattern.nlp
+	url = https://github.com/bnosac/pattern.nlp
+[submodule "plr.utils"]
+	path = plr.utils
+	url = https://github.com/bnosac/plr.utils
+[submodule "ruimtehol"]
+	path = ruimtehol
+	url = https://github.com/bnosac/ruimtehol
 [submodule "sentencepiece"]
 	path = sentencepiece
 	url = https://github.com/bnosac/sentencepiece
 [submodule "spark.sas7bdat"]
 	path = spark.sas7bdat
 	url = https://github.com/bnosac/spark.sas7bdat
+[submodule "taskscheduleR"]
+	path = taskscheduleR
+	url = https://github.com/bnosac/taskscheduleR
 [submodule "textplot"]
 	path = textplot
 	url = https://github.com/bnosac/textplot
@@ -63,6 +133,9 @@
 [submodule "udpipe"]
 	path = udpipe
 	url = https://github.com/bnosac/udpipe
+[submodule "wavesurfer"]
+	path = wavesurfer
+	url = https://github.com/bnosac/wavesurfer
 [submodule "word2vec"]
 	path = word2vec
 	url = https://github.com/bnosac/word2vec
